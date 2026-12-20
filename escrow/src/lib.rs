@@ -10500,6 +10500,8 @@ impl StarfundEscrow {
         }
         .publish(&env);
 
+        extend_ttl_for_activity(&env, &escrow, Some(investor.clone()));
+
         escrow
     }
 
